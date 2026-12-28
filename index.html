@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#081a16" />
+  <title>Legendary Football Stadiums | Interactive Map</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="map-layout" aria-label="Football stadium map">
+      <div class="map-container">
+        <div id="map" role="application" aria-label="Interactive map with football stadium markers"></div>
+        <div class="map-label"><span class="pulse"></span> INTERACTIVE MAP</div>
+        <div class="map-legend" aria-label="Marker categories">
+          <div><span class="legend-icon european" aria-hidden="true">⚽</span> European club stadiums</div>
+          <div><span class="legend-icon south-american" aria-hidden="true">★</span> South American stadiums</div>
+          <div><span class="legend-icon national" aria-hidden="true">🏟</span> National venues</div>
+        </div>
+      </div>
+      <aside class="sidebar">
+        <div class="sidebar-heading"><div><h1>Stadium guide</h1></div><span class="count">10</span></div>
+        <section class="stadium-details" id="stadium-details" aria-live="polite" aria-label="Selected stadium">
+          <div class="empty-details">
+            <span aria-hidden="true">⚽</span>
+            <h2>Choose a stadium</h2>
+            <p>Click a marker on the map or select a stadium below to see its details.</p>
+          </div>
+        </section>
+        <div class="list-heading">All stadiums <button type="button" id="show-all">Show all on map</button></div>
+        <div class="stadium-list" id="stadium-list"></div>
+      </aside>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
